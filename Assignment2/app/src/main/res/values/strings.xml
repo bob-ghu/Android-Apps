@@ -1,0 +1,35 @@
+<resources>
+    <string name="project_name">Assignment2</string>
+    <string name="app_name">Instrument Rental</string>
+    <string name="credit_symbol">¢</string>
+    <string name="num_placeholder">000</string>
+
+    <!-- Instrument Name & Description -->
+    <string name="clarinet">Clarinet</string>
+    <string name="clarinet_desc">Leblanc CL650 Bb Clarinet</string>
+    <string name="trumpet">Trumpet</string>
+    <string name="trumpet_desc">YTR-4435ll Trumpet</string>
+    <string name="guitar">Guitar</string>
+    <string name="guitar_desc">Music Alley MA34-N Classical Junior Acoustic Guitar</string>
+    <string name="violin">Violin</string>
+    <string name="violin_desc">Spicato Italy Violin V101 Half Size ½ Violin</string>
+
+    <!-- Instrument Add-Ons -->
+    <string name="addons_label">Add-Ons:</string>
+    <string name="instrument_case">Case</string>
+    <string name="cleaning_kit">Cleaning Kit</string>
+
+    <!-- Credit Cost -->
+    <string name="credits_label">Credits:</string>
+    <string name="per_month">/month</string>
+
+    <!-- Seek Bar -->
+    <string name="month_label">Month(s):</string>
+    <string name="total_credits">Total Credits:</string>
+
+    <!-- Buttons -->
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="rent">Rent</string>
+    <string name="save">Save</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="project_name">Tugasan1</string>
+    <string name="app_name">Pengira Panjat</string>
+    <string name="score">Markah:</string>
+    <string name="climb_button">Panjat</string>
+    <string name="fall_button">Jatuh</string>
+    <string name="reset_button">Semula</string>
+    <string name="hold">Pemegang</string>
+
+    <!-- Image Description -->
+    <string name="wall">Dinding Kayu</string>
+    <string name="hold1">Pemegang 1</string>
+    <string name="hold2">Pemegang 2</string>
+    <string name="hold3">Pemegang 3</string>
+    <string name="hold4">Pemegang 4</string>
+    <string name="hold5">Pemegang 5</string>
+    <string name="hold6">Pemegang 6</string>
+    <string name="hold7">Pemegang 7</string>
+    <string name="hold8">Pemegang 8</string>
+    <string name="hold9">Pemegang 9</string>
+    <string name="hand">Tangan</string>
+    <string name="hand_open">Tangan Terbuka</string>
+</resources>

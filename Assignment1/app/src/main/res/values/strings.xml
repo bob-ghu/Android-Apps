@@ -1,0 +1,23 @@
+<resources>
+    <string name="project_name">Assignment1</string>
+    <string name="app_name">Climb Tracker</string>
+    <string name="score">Score:</string>
+    <string name="climb_button">Climb</string>
+    <string name="fall_button">Fall</string>
+    <string name="reset_button">Reset</string>
+    <string name="hold">Hold</string>
+
+    <!-- Image Description -->
+    <string name="wall">Wood Wall</string>
+    <string name="hold1">Hold 1</string>
+    <string name="hold2">Hold 2</string>
+    <string name="hold3">Hold 3</string>
+    <string name="hold4">Hold 4</string>
+    <string name="hold5">Hold 5</string>
+    <string name="hold6">Hold 6</string>
+    <string name="hold7">Hold 7</string>
+    <string name="hold8">Hold 8</string>
+    <string name="hold9">Hold 9</string>
+    <string name="hand">Hand</string>
+    <string name="hand_open">Open Hand</string>
+</resources>

@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <!-- Wood Wallpaper -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@string/wall"
+        android:scaleType="fitXY"
+        android:src="@drawable/wall" />
+
+    <!-- Main UI Layout -->
+    <LinearLayout
+        android:id="@+id/mainLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!-- Title & Score -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <!-- Title -->
+            <TextView
+                android:id="@+id/title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.5"
+                android:background="@color/theme"
+                android:gravity="center"
+                android:paddingTop="10dp"
+                android:paddingBottom="10dp"
+                android:shadowColor="@color/grey"
+                android:shadowDx="5"
+                android:shadowDy="5"
+                android:shadowRadius="5"
+                android:text="@string/app_name"
+                android:textColor="@color/white"
+                android:textSize="40sp" />
+
+            <!-- Score Text -->
+            <TextView
+                android:id="@+id/scoreText"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.3"
+                android:gravity="end"
+                android:shadowColor="@color/grey"
+                android:shadowDx="5"
+                android:shadowDy="5"
+                android:shadowRadius="5"
+                android:text="@string/score"
+                android:textColor="@color/black"
+                android:textSize="48sp" />
+
+            <!-- Score Number -->
+            <TextView
+                android:id="@+id/scoreNum"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.2"
+                android:gravity="start"
+                android:paddingStart="20dp"
+                android:paddingEnd="0dp"
+                android:shadowColor="@color/grey"
+                android:shadowDx="5"
+                android:shadowDy="5"
+                android:shadowRadius="5"
+                android:textColor="@color/black"
+                android:textSize="48sp" />
+
+        </LinearLayout>
+
+        <!-- Hold Progress Line -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="75dp"
+            android:layout_marginBottom="10dp">
+
+            <View
+                android:id="@+id/line"
+                android:layout_width="match_parent"
+                android:layout_height="4dp"
+                android:background="@color/grey"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <View
+                android:id="@+id/hold5"
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:background="@drawable/circle_purple"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <View
+                android:id="@+id/hold6"
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_marginStart="60dp"
+                android:background="@drawable/circle_purple"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/hold5" />
+
+            <View
+                android:id="@+id/hold4"
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_marginEnd="60dp"
+                android:background="@drawable/circle_purple"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/hold5" />
+
+            <View
+                android:id="@+id/hold3"
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_marginEnd="60dp"
+                android:background="@drawable/circle_green"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/hold4" />
+
+            <View
+                android:id="@+id/hold2"
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_marginEnd="60dp"
+                android:background="@drawable/circle_green"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/hold3" />
+
+            <View
+                android:id="@+id/hold1"
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_marginEnd="60dp"
+                android:background="@drawable/circle_green"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/hold2" />
+
+            <View
+                android:id="@+id/hold7"
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_marginStart="60dp"
+                android:background="@drawable/circle_red"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/hold6" />
+
+            <View
+                android:id="@+id/hold8"
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_marginStart="60dp"
+                android:background="@drawable/circle_red"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/hold7" />
+
+            <View
+                android:id="@+id/hold9"
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_marginStart="60dp"
+                android:background="@drawable/circle_red"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/hold8" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- Climbing Hand -->
+        <ImageView
+            android:id="@+id/hand"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="15dp"
+            android:contentDescription="@string/hand"
+            android:scaleType="fitCenter"
+            app:srcCompat="@drawable/hand"
+            android:visibility="invisible" />
+
+        <!-- Buttons -->
+        <LinearLayout
+            style="?android:attr/buttonBarStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <!-- Reset -->
+            <Button
+                android:id="@+id/resetButton"
+                android:layout_width="0dp"
+                android:layout_weight="0.1"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="40dp"
+                android:layout_marginEnd="200dp"
+                android:backgroundTint="@color/theme"
+                android:paddingTop="15dp"
+                android:paddingBottom="15dp"
+                android:text="@string/reset_button"
+                android:textSize="25sp" />
+
+            <!-- Fall -->
+            <Button
+                android:id="@+id/fallButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="40dp"
+                android:layout_marginEnd="20dp"
+                android:layout_weight="0.1"
+                android:backgroundTint="@color/red"
+                android:paddingTop="15dp"
+                android:paddingBottom="15dp"
+                android:text="@string/fall_button"
+                android:textSize="25sp" />
+
+            <!-- Climb -->
+            <Button
+                android:id="@+id/climbButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="40dp"
+                android:layout_weight="0.1"
+                android:backgroundTint="@color/green"
+                android:paddingTop="15dp"
+                android:paddingBottom="15dp"
+                android:text="@string/climb_button"
+                android:textSize="25sp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
